@@ -1,0 +1,22 @@
+name: ML Pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  ml_pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Data Preparation
+        run: echo "Preparing data..."
+
+      - name: Training
+        run: echo "Training model..."
+
+      - name: Evaluation
+        run: echo "Evaluating model..."
